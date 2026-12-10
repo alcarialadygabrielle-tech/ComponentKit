@@ -1,10 +1,9 @@
+
 package com.example.componentkit.ui.theme
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
-import com.example.compose.darkScheme
-import com.example.compose.lightScheme
 
 @Composable
 fun AppTheme(
