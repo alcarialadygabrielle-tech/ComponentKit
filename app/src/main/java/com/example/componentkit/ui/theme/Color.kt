@@ -4,84 +4,60 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
-// LIGHT THEME COLORS
-val primaryLight = Color(0xFFC2185B)
+// Seed color #3A5BA9, exported in the style of Material Theme Builder.
+// Colors live ONLY in this file. Components read them from MaterialTheme.
+
+val primaryLight = Color(0xFF3A5BA9)
 val onPrimaryLight = Color(0xFFFFFFFF)
-val primaryContainerLight = Color(0xFFFFD9E4)
-val onPrimaryContainerLight = Color(0xFF3E0018)
-
-val secondaryLight = Color(0xFF765763)
+val primaryContainerLight = Color(0xFFDAE2FF)
+val onPrimaryContainerLight = Color(0xFF001848)
+val secondaryLight = Color(0xFF585E71)
 val onSecondaryLight = Color(0xFFFFFFFF)
-val secondaryContainerLight = Color(0xFFFFD9E4)
-val onSecondaryContainerLight = Color(0xFF2C151F)
-
-val tertiaryLight = Color(0xFF805343)
+val secondaryContainerLight = Color(0xFFDCE2F9)
+val onSecondaryContainerLight = Color(0xFF151B2C)
+val tertiaryLight = Color(0xFF745470)
 val onTertiaryLight = Color(0xFFFFFFFF)
-val tertiaryContainerLight = Color(0xFFFFDBCC)
-val onTertiaryContainerLight = Color(0xFF321306)
-
+val tertiaryContainerLight = Color(0xFFFFD6F8)
+val onTertiaryContainerLight = Color(0xFF2B122A)
 val errorLight = Color(0xFFBA1A1A)
 val onErrorLight = Color(0xFFFFFFFF)
 val errorContainerLight = Color(0xFFFFDAD6)
 val onErrorContainerLight = Color(0xFF410002)
+val backgroundLight = Color(0xFFFAF8FF)
+val onBackgroundLight = Color(0xFF1A1B21)
+val surfaceLight = Color(0xFFFAF8FF)
+val onSurfaceLight = Color(0xFF1A1B21)
+val surfaceVariantLight = Color(0xFFE1E2EC)
+val onSurfaceVariantLight = Color(0xFF44464F)
+val outlineLight = Color(0xFF757780)
+val outlineVariantLight = Color(0xFFC5C6D0)
 
-val backgroundLight = Color(0xFFFFF8F8)
-val onBackgroundLight = Color(0xFF211A1C)
-
-val surfaceLight = Color(0xFFFFF8F8)
-val onSurfaceLight = Color(0xFF211A1C)
-
-val surfaceVariantLight = Color(0xFFF2DDE2)
-val onSurfaceVariantLight = Color(0xFF514348)
-
-val outlineLight = Color(0xFF847379)
-val outlineVariantLight = Color(0xFFD5C2C7)
-
-val inverseSurfaceLight = Color(0xFF362F31)
-val inverseOnSurfaceLight = Color(0xFFFAEEF0)
-val inversePrimaryLight = Color(0xFFFFB1C8)
-
-
-// DARK THEME COLORS
-val primaryDark = Color(0xFFFFB1C8)
-val onPrimaryDark = Color(0xFF65002B)
-val primaryContainerDark = Color(0xFF8F0041)
-val onPrimaryContainerDark = Color(0xFFFFD9E4)
-
-val secondaryDark = Color(0xFFE6BDC9)
-val onSecondaryDark = Color(0xFF432A35)
-val secondaryContainerDark = Color(0xFF5C404B)
-val onSecondaryContainerDark = Color(0xFFFFD9E4)
-
-val tertiaryDark = Color(0xFFF2B9A0)
-val onTertiaryDark = Color(0xFF4B281A)
-val tertiaryContainerDark = Color(0xFF653D2D)
-val onTertiaryContainerDark = Color(0xFFFFDBCC)
-
+val primaryDark = Color(0xFFB1C5FF)
+val onPrimaryDark = Color(0xFF002B75)
+val primaryContainerDark = Color(0xFF1F4290)
+val onPrimaryContainerDark = Color(0xFFDAE2FF)
+val secondaryDark = Color(0xFFC0C6DC)
+val onSecondaryDark = Color(0xFF2A3042)
+val secondaryContainerDark = Color(0xFF404659)
+val onSecondaryContainerDark = Color(0xFFDCE2F9)
+val tertiaryDark = Color(0xFFE3BADA)
+val onTertiaryDark = Color(0xFF43273F)
+val tertiaryContainerDark = Color(0xFF5B3D57)
+val onTertiaryContainerDark = Color(0xFFFFD6F8)
 val errorDark = Color(0xFFFFB4AB)
 val onErrorDark = Color(0xFF690005)
 val errorContainerDark = Color(0xFF93000A)
 val onErrorContainerDark = Color(0xFFFFDAD6)
+val backgroundDark = Color(0xFF121318)
+val onBackgroundDark = Color(0xFFE3E2E9)
+val surfaceDark = Color(0xFF121318)
+val onSurfaceDark = Color(0xFFE3E2E9)
+val surfaceVariantDark = Color(0xFF44464F)
+val onSurfaceVariantDark = Color(0xFFC5C6D0)
+val outlineDark = Color(0xFF8F909A)
+val outlineVariantDark = Color(0xFF44464F)
 
-val backgroundDark = Color(0xFF191114)
-val onBackgroundDark = Color(0xFFEFDFE3)
-
-val surfaceDark = Color(0xFF191114)
-val onSurfaceDark = Color(0xFFEFDFE3)
-
-val surfaceVariantDark = Color(0xFF514348)
-val onSurfaceVariantDark = Color(0xFFD5C2C7)
-
-val outlineDark = Color(0xFF9E8C92)
-val outlineVariantDark = Color(0xFF514348)
-
-val inverseSurfaceDark = Color(0xFFEFDFE3)
-val inverseOnSurfaceDark = Color(0xFF362F31)
-val inversePrimaryDark = Color(0xFFC2185B)
-
-
-// LIGHT COLOR SCHEME
-val lightScheme = lightColorScheme(
+val LightColors = lightColorScheme(
     primary = primaryLight,
     onPrimary = onPrimaryLight,
     primaryContainer = primaryContainerLight,
@@ -105,15 +81,10 @@ val lightScheme = lightColorScheme(
     surfaceVariant = surfaceVariantLight,
     onSurfaceVariant = onSurfaceVariantLight,
     outline = outlineLight,
-    outlineVariant = outlineVariantLight,
-    inverseSurface = inverseSurfaceLight,
-    inverseOnSurface = inverseOnSurfaceLight,
-    inversePrimary = inversePrimaryLight
+    outlineVariant = outlineVariantLight
 )
 
-
-// DARK COLOR SCHEME
-val darkScheme = darkColorScheme(
+val DarkColors = darkColorScheme(
     primary = primaryDark,
     onPrimary = onPrimaryDark,
     primaryContainer = primaryContainerDark,
@@ -137,8 +108,5 @@ val darkScheme = darkColorScheme(
     surfaceVariant = surfaceVariantDark,
     onSurfaceVariant = onSurfaceVariantDark,
     outline = outlineDark,
-    outlineVariant = outlineVariantDark,
-    inverseSurface = inverseSurfaceDark,
-    inverseOnSurface = inverseOnSurfaceDark,
-    inversePrimary = inversePrimaryDark
+    outlineVariant = outlineVariantDark
 )

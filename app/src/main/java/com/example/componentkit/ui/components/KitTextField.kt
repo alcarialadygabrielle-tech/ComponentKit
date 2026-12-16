@@ -22,8 +22,7 @@ fun KitTextField(
         value = value,
         onValueChange = onValueChange,
         label = { Text(label) },
-        leadingIcon = leadingIcon?.let { icon -> { Icon(icon, contentDescription =
-            null) } },
+        leadingIcon = leadingIcon?.let { icon -> { Icon(icon, contentDescription = null) } },
         isError = errorMessage != null,
         supportingText = errorMessage?.let { msg -> { Text(msg) } },
         singleLine = true,
